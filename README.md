@@ -20,8 +20,10 @@ B.Tech CSE Student | Learning C++ & Python | Aspiring Software Developer 🚀
 
 ## 🛠️ Technical Skills
 
-- C++
-- Python+
+![C++](https://img.shields.io/badge/C++-Learning-blue)
+![Python](https://img.shields.io/badge/Python-Learning-yellow)
+![Student](https://img.shields.io/badge/B.Tech-CSE-green)
+![GitHub](https://img.shields.io/badge/GitHub-Developer-black)
 
 
 ## 📖 Currently Learning
