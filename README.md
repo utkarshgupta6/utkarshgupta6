@@ -1,7 +1,6 @@
 <!-- Introduction -->
 <p align="center">
-  👋 <b>Hi! I'm a First-Year Computer Science & Engineering student.</b><br>
-  Currently focused on building strong programming foundations in Python, Concepts.
+B.Tech CSE Student | Learning C++ & Python | Aspiring Software Developer 🚀
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/utkarsho4?obrf=M2tzM20xcDMxeGY0) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=whit)](https://youtube.com/@musicfeel4?si=s0mrl2BsdiiWjG8y) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dg2814952@gmail.com) 
